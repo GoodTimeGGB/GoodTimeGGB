@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" shape-rendering="crispEdges">
+  <title>Yuanbao Fact Check</title>
+  <style>@media (prefers-color-scheme:dark){path:first-of-type{stroke:#91e8d8;stroke-opacity:.62;stroke-width:.85}}</style>
+  <path fill="#23233c" d="M6 1h8v1h2v2h2v2h1v7h-1v2h-1v1h2v2h2v2h2v2h-1v1h-4v-2h-2v-2h-2v-2h-1v1H6v-1H4v-2H2v-2H1V6h1V4h2V2h2Z"/>
+  <path fill="#59b8cd" d="M6 3h8v1h2v2h1v7h-1v1h-2v2H6v-1H4v-2H3V6h1V4h2Z"/>
+  <path fill="#96f4df" d="M6 3h8v1h1v3h1v3h-2v2h-2v2H6v-1H4V6h1V4h1Z"/>
+  <path fill="#fff8df" d="M6 5h4v1H8v1H7v2H5V7h1Z"/>
+  <path fill="#24465a" d="M7 10h2v1h1V9h2V7h2v3h-2v2h-1v1H9v-1H7Z"/>
+  <path fill="#fd9d5c" d="M16 16h1v1h1v1h2v2h1v1h-2v-1h-1v-1h-2v-1h-1v-1h1Z"/>
+</svg>

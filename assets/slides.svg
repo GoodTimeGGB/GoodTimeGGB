@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" shape-rendering="crispEdges">
+  <title>PPT Style Expert</title>
+  <style>@media (prefers-color-scheme:dark){path:first-of-type{stroke:#cca9fa;stroke-opacity:.62;stroke-width:.85}}</style>
+  <path fill="#24223d" d="M4 2h18v2h1v12h-2v2h-1v3H1v-1H0V6h2V3h2Z"/>
+  <path fill="#b892ff" d="M3 3h18v1h1v12H3Z"/>
+  <path fill="#24223d" d="M1 6h19v12H1Z"/>
+  <path fill="#f8dcff" d="M2 7h17v12H2Z"/>
+  <path fill="#bc90ee" d="M2 17h17v2H2Zm1-9h14v1H3Z"/>
+  <path fill="#8955d3" d="M4 11h5v5H4Zm7 0h6v1h-6zm0 3h4v1h-4Z"/>
+  <path fill="#ffe490" d="M5 12h3v3H5Z"/>
+</svg>
